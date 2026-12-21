@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,valid record accepted,all 6 fields are valid,pass ,T01 normal input.png
+T02,Missing or empty input,missing timestamp rejected,Blank timestamp detected,pass,T02 missing input.png
+T03,Constraint violation,unsupported sensor rejected,Invalid sensor detected,pass,T03 invalid sensor.png

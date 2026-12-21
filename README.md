@@ -165,33 +165,26 @@ The project follows the workflow below:
 
 ---
 
-## 📁 PROJECT STRUCTURE
+## 📋 INTERFACE SPECIFICATION SUMMARY
 
-```text
-SWYNEX_TASK_01_DEFINE_INTERFACES/
-│
-├── 01_Original_Input/
-│   ├── practice-data.csv
-│   ├── data-dictionary.csv
-│   └── mock-input.json
-│
-├── 02_Working_Files/
-│   └── Working_Output.csv
-│
-├── 03_Interface_Specification/
-│   └── Interface_Specification
-│
-├── 04_Validation/
-│   └── Validation_Results.csv
-│
-├── 05_Evidence/
-│   ├── T01_Normal_Input.png
-│   ├── T02_Missing_Input.png
-│   └── T03_Invalid_Sensor.png
-│
-└── 06_Report/
-    └── README.md
-```
+The following table summarizes the interface requirements defined for the simulated sensor monitoring system.
+
+| Sensor Type | Data Type | Measurement Unit | Purpose |
+|---|---|---|---|
+| Voltage | Numeric | Volts (V) | Voltage measurement |
+| Current | Numeric | Amperes (A) | Current measurement |
+| Temperature | Numeric | Degrees Celsius (°C) | Temperature measurement |
+
+**Common Interface Fields:**
+
+- Sample ID – Identifies each sensor record.
+- Timestamp – Stores the date and time of measurement.
+- Sensor – Identifies the sensor category.
+- Value – Stores the measured value.
+- Threshold – Defines the comparison value.
+- Status – Represents the record status.
+
+The interface specification ensures that all sensor records follow a consistent data representation format.
 
 ---
 
